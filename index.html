@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小查罐｜發薪日自動轉存（示意畫面）</title>
+    <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-y-0{top:0;bottom:0}.-right-2{right:-.5rem}.-top-1\.5{top:-.375rem}.bottom-0{bottom:0}.left-1\/2{left:50%}.left-3\.5{left:.875rem}.right-3{right:.75rem}.right-3\.5{right:.875rem}.top-0{top:0}.top-6{top:1.5rem}.z-20{z-index:20}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-2\.5{margin-bottom:.625rem}.mb-3{margin-bottom:.75rem}.ml-0\.5{margin-left:.125rem}.ml-2{margin-left:.5rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2\.5{margin-top:.625rem}.mt-3{margin-top:.75rem}.mt-3\.5{margin-top:.875rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-14{height:3.5rem}.h-2{height:.5rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-8{height:2rem}.h-9{height:2.25rem}.min-h-screen{min-height:100vh}.w-1\.5{width:.375rem}.w-14{width:3.5rem}.w-2{width:.5rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-\[414px\]{max-width:414px}.max-w-\[90\%\]{max-width:90%}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.rotate-180{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-180{--tw-rotate:180deg}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.list-disc{list-style-type:disc}.appearance-none{-webkit-appearance:none;-moz-appearance:none;appearance:none}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.justify-around{justify-content:space-around}.gap-2{gap:.5rem}.gap-4{gap:1rem}.space-x-1>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.25rem*var(--tw-space-x-reverse));margin-left:calc(.25rem*(1 - var(--tw-space-x-reverse)))}.space-x-1\.5>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.375rem*var(--tw-space-x-reverse));margin-left:calc(.375rem*(1 - var(--tw-space-x-reverse)))}.space-x-2>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.5rem*var(--tw-space-x-reverse));margin-left:calc(.5rem*(1 - var(--tw-space-x-reverse)))}.space-x-2\.5>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.625rem*var(--tw-space-x-reverse));margin-left:calc(.625rem*(1 - var(--tw-space-x-reverse)))}.space-y-0\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.125rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.125rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-3\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.875rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.875rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-gray-100>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(243 244 246/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:.75rem}.rounded-b-3xl{border-bottom-right-radius:1.5rem;border-bottom-left-radius:1.5rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-\[\#999999\]{--tw-border-opacity:1;border-color:rgb(153 153 153/var(--tw-border-opacity,1))}.border-\[\#B2ECEE\]{--tw-border-opacity:1;border-color:rgb(178 236 238/var(--tw-border-opacity,1))}.border-\[\#E2E6EA\]{--tw-border-opacity:1;border-color:rgb(226 230 234/var(--tw-border-opacity,1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246/var(--tw-border-opacity,1))}.bg-\[\#00B4B8\]{--tw-bg-opacity:1;background-color:rgb(0 180 184/var(--tw-bg-opacity,1))}.bg-\[\#222222\]\/95{background-color:rgba(34,34,34,.95)}.bg-\[\#B2ECEE\]{--tw-bg-opacity:1;background-color:rgb(178 236 238/var(--tw-bg-opacity,1))}.bg-\[\#E6F8F8\]{--tw-bg-opacity:1;background-color:rgb(230 248 248/var(--tw-bg-opacity,1))}.bg-\[\#E87A24\]{--tw-bg-opacity:1;background-color:rgb(232 122 36/var(--tw-bg-opacity,1))}.bg-\[\#EAECEF\]{--tw-bg-opacity:1;background-color:rgb(234 236 239/var(--tw-bg-opacity,1))}.bg-\[\#EEF3F5\]{--tw-bg-opacity:1;background-color:rgb(238 243 245/var(--tw-bg-opacity,1))}.bg-\[\#F0F3F5\]{--tw-bg-opacity:1;background-color:rgb(240 243 245/var(--tw-bg-opacity,1))}.bg-\[\#F2F4F7\]{--tw-bg-opacity:1;background-color:rgb(242 244 247/var(--tw-bg-opacity,1))}.bg-\[\#F5F7F8\]{--tw-bg-opacity:1;background-color:rgb(245 247 248/var(--tw-bg-opacity,1))}.bg-\[\#F7F9FA\]{--tw-bg-opacity:1;background-color:rgb(247 249 250/var(--tw-bg-opacity,1))}.bg-\[\#FF6B35\]{--tw-bg-opacity:1;background-color:rgb(255 107 53/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-0\.5{padding:.125rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.pb-2\.5{padding-bottom:.625rem}.pb-24{padding-bottom:6rem}.pb-28{padding-bottom:7rem}.pb-3{padding-bottom:.75rem}.pb-4{padding-bottom:1rem}.pb-5{padding-bottom:1.25rem}.pl-12{padding-left:3rem}.pl-4{padding-left:1rem}.pl-5{padding-left:1.25rem}.pr-10{padding-right:2.5rem}.pr-3\.5{padding-right:.875rem}.pr-4{padding-right:1rem}.pr-9{padding-right:2.25rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-3{padding-top:.75rem}.pt-4{padding-top:1rem}.pt-5{padding-top:1.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[13px\]{font-size:13px}.text-\[15px\]{font-size:15px}.text-\[17px\]{font-size:17px}.text-\[32px\]{font-size:32px}.text-\[8px\]{font-size:8px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.text-\[\#00969A\]{--tw-text-opacity:1;color:rgb(0 150 154/var(--tw-text-opacity,1))}.text-\[\#00B4B8\]{--tw-text-opacity:1;color:rgb(0 180 184/var(--tw-text-opacity,1))}.text-\[\#222222\]{--tw-text-opacity:1;color:rgb(34 34 34/var(--tw-text-opacity,1))}.text-\[\#333333\]{--tw-text-opacity:1;color:rgb(51 51 51/var(--tw-text-opacity,1))}.text-\[\#444444\]{--tw-text-opacity:1;color:rgb(68 68 68/var(--tw-text-opacity,1))}.text-\[\#555555\]{--tw-text-opacity:1;color:rgb(85 85 85/var(--tw-text-opacity,1))}.text-\[\#666666\]{--tw-text-opacity:1;color:rgb(102 102 102/var(--tw-text-opacity,1))}.text-\[\#777777\]{--tw-text-opacity:1;color:rgb(119 119 119/var(--tw-text-opacity,1))}.text-\[\#888888\]{--tw-text-opacity:1;color:rgb(136 136 136/var(--tw-text-opacity,1))}.text-\[\#999999\]{--tw-text-opacity:1;color:rgb(153 153 153/var(--tw-text-opacity,1))}.text-\[\#E87A24\]{--tw-text-opacity:1;color:rgb(232 122 36/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.shadow-\[0_2px_10px_rgba\(0\2c 0\2c 0\2c 0\.03\)\]{--tw-shadow:0 2px 10px rgba(0,0,0,.03);--tw-shadow-colored:0 2px 10px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_2px_8px_rgba\(0\2c 0\2c 0\2c 0\.03\)\]{--tw-shadow:0 2px 8px rgba(0,0,0,.03);--tw-shadow-colored:0 2px 8px var(--tw-shadow-color)}.shadow-\[0_2px_8px_rgba\(0\2c 0\2c 0\2c 0\.03\)\],.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-md,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.shadow-\[\#00B4B8\]\/25{--tw-shadow-color:rgba(0,180,184,.25);--tw-shadow:var(--tw-shadow-colored)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-200{transition-duration:.2s}.duration-300{transition-duration:.3s}.hover\:border-\[\#00B4B8\]\/40:hover{border-color:rgba(0,180,184,.4)}.hover\:bg-\[\#009FA3\]:hover{--tw-bg-opacity:1;background-color:rgb(0 159 163/var(--tw-bg-opacity,1))}.hover\:bg-\[\#d5f4f4\]:hover{--tw-bg-opacity:1;background-color:rgb(213 244 244/var(--tw-bg-opacity,1))}.hover\:bg-\[\#d6f3f3\]:hover{--tw-bg-opacity:1;background-color:rgb(214 243 243/var(--tw-bg-opacity,1))}.hover\:bg-\[\#daf4f4\]:hover{--tw-bg-opacity:1;background-color:rgb(218 244 244/var(--tw-bg-opacity,1))}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246/var(--tw-bg-opacity,1))}.hover\:bg-gray-50\/70:hover{background-color:rgba(249,250,251,.7)}.hover\:text-\[\#222222\]:hover{--tw-text-opacity:1;color:rgb(34 34 34/var(--tw-text-opacity,1))}.focus\:border-\[\#00B4B8\]:focus{--tw-border-opacity:1;border-color:rgb(0 180 184/var(--tw-border-opacity,1))}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-\[0\.99\]:active{--tw-scale-x:0.99;--tw-scale-y:0.99;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width:640px){.sm\:min-h-\[820px\]{min-height:820px}.sm\:rounded-\[36px\]{border-radius:36px}.sm\:border-\[6px\]{border-width:6px}.sm\:border-\[\#1E2229\]{--tw-border-opacity:1;border-color:rgb(30 34 41/var(--tw-border-opacity,1))}.sm\:py-6{padding-top:1.5rem;padding-bottom:1.5rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}.sm\:shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}}</style>
+    <style>
+        body {
+            font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #E8ECEF;
+            color: #222222;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* 隱藏數字輸入框上下箭頭 */
+        input[type=number]::-webkit-inner-spin-button,
+        input[type=number]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        input[type=number] {
+            -moz-appearance: textfield;
+        }
+        /* 避免 iOS 月份選擇器溢出容器 */
+        input[type="month"] {
+            min-width: 0;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+        /* 自訂捲軸隱藏 */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .pl-12 { padding-left: 3.6rem; }
+        /* iPhone 上年月欄位的顯示修正 */
+        input[type="month"] {
+            -webkit-appearance: none;
+            appearance: none;
+            display: block;
+            width: 100%;
+            min-height: 44px;
+            text-align: left;
+        }
+        input[type="month"]::-webkit-date-and-time-value { text-align: left; }
+    </style>
+</head>
+<body class="min-h-screen flex justify-center items-start sm:py-6">
+
+    <!-- 手機外框容器（桌面版模擬 iPhone 比例，手機版滿版顯示） -->
+    <div class="w-full max-w-[414px] min-h-screen sm:min-h-[820px] bg-[#F5F7F8] sm:rounded-[36px] sm:shadow-2xl sm:border-[6px] sm:border-[#1E2229] flex flex-col overflow-hidden relative">
+
+        <!-- 全域提示訊息（取代 alert） -->
+        <div id="toast-message" class="hidden fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-[#222222]/95 text-white px-4 py-2.5 rounded-full shadow-lg text-xs font-medium flex items-center space-x-2 max-w-[90%] transition-all">
+            <span class="w-2 h-2 rounded-full bg-[#FF6B35] shrink-0"></span>
+            <span id="toast-text">提示訊息</span>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- 畫面一：我的小查罐總覽頁 (view-overview)   -->
+        <!-- ========================================== -->
+        <div id="view-overview" class="flex-1 flex flex-col bg-[#F5F7F8]">
+            <!-- Richart 頂部導覽列 -->
+            <header class="bg-white px-4 pt-4 pb-3 flex items-center justify-between sticky top-0 z-20">
+                <button type="button" onclick="showToast('目前已位於我的小查罐總覽')" class="w-9 h-9 flex items-center justify-center rounded-full hover:bg-gray-100 text-[#222222]">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                </button>
+                <h1 class="text-[17px] font-bold text-[#222222] tracking-wide">我的小查罐</h1>
+                <div class="w-9"></div>
+            </header>
+
+            <!-- 總餘額與快速設定橫幅區（白底延伸） -->
+            <div class="bg-white px-5 pt-2 pb-5 rounded-b-3xl shadow-[0_2px_10px_rgba(0,0,0,0.03)]">
+                <div class="text-center">
+                    <div class="inline-flex items-center space-x-1 text-xs text-[#666666] font-medium">
+                        <span>小查罐總餘額</span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-[#999999] text-[#999999] inline-flex items-center justify-center text-[10px]">i</span>
+                    </div>
+                    <div class="text-[32px] font-black text-[#222222] tracking-tight mt-0.5 leading-tight">
+                        $150,000
+                    </div>
+                </div>
+
+                <!-- Richart 淺藍綠提示橫幅 -->
+                <div onclick="switchView('setup')" class="mt-4 bg-[#E6F8F8] hover:bg-[#daf4f4] active:scale-[0.99] transition cursor-pointer rounded-2xl px-3.5 py-2.5 flex items-center justify-between">
+                    <div class="flex items-center space-x-2 min-w-0">
+                        <span class="w-5 h-5 rounded-full bg-[#B2ECEE] text-[#00969A] font-bold text-[11px] flex items-center justify-center shrink-0">%</span>
+                        <p class="text-xs text-[#333333] truncate">
+                            薪水入帳自動存，輕鬆達成<span class="text-[#E87A24] font-bold">存錢目標</span>
+                        </p>
+                    </div>
+                    <span class="text-xs font-bold text-[#00969A] shrink-0 ml-2 flex items-center">
+                        立即設定
+                        <svg class="w-3.5 h-3.5 ml-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                    </span>
+                </div>
+            </div>
+
+            <!-- 存錢目標罐列表 -->
+            <div class="flex-1 px-4 pt-5 pb-24 space-y-3.5 overflow-y-auto no-scrollbar">
+                <div class="flex items-center justify-between px-1">
+                    <h2 class="text-[15px] font-bold text-[#222222]">存錢目標罐 (3)</h2>
+                    <span class="text-xs font-medium text-[#00B4B8] cursor-pointer" onclick="selectJarAndGoSetup('日本旅行')">點擊卡片設定轉存</span>
+                </div>
+
+                <!-- 目標罐 1：日本旅行 (62%) -->
+                <div onclick="selectJarAndGoSetup('日本旅行')" class="bg-white rounded-2xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.03)] border border-gray-100 hover:border-[#00B4B8]/40 transition cursor-pointer">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="w-1.5 h-4 rounded-full bg-[#00B4B8]"></span>
+                            <span class="text-base font-bold text-[#222222]">日本旅行</span>
+                            <span class="text-[11px] text-[#666666] bg-[#F2F4F7] px-2.5 py-0.5 rounded-full font-medium">旅遊目標</span>
+                        </div>
+                        <div class="flex items-center text-[#00B4B8] font-bold text-sm">
+                            <span>62%</span>
+                            <svg class="w-4 h-4 ml-0.5 text-[#999999]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                        </div>
+                    </div>
+
+                    <!-- 進度條 -->
+                    <div class="w-full bg-[#EAECEF] rounded-full h-2 mt-3 mb-2.5 overflow-hidden">
+                        <div class="bg-[#00B4B8] h-2 rounded-full" style="width: 62%"></div>
+                    </div>
+
+                    <div class="flex items-baseline justify-between pb-3 border-b border-gray-100">
+                        <div class="text-xs text-[#666666]">
+                            已存 <span class="text-[15px] font-bold text-[#222222] ml-0.5">NT$62,000</span>
+                        </div>
+                        <div class="text-xs text-[#888888]">目標 NT$100,000</div>
+                    </div>
+
+                    <!-- 底部發薪日自動轉存狀態與按鈕 -->
+                    <div class="pt-3 flex items-center justify-between">
+                        <div>
+                            <div class="flex items-center space-x-1.5">
+                                <span class="text-[13px] font-bold text-[#222222]">發薪日自動轉存</span>
+                            </div>
+                            <div id="jar-status-日本旅行" class="text-[11px] text-[#888888] mt-0.5">尚未設定自動轉存</div>
+                        </div>
+                        <button type="button" onclick="event.stopPropagation(); selectJarAndGoSetup('日本旅行')" class="bg-[#E6F8F8] hover:bg-[#d5f4f4] text-[#00969A] border border-[#B2ECEE] text-xs font-bold px-3.5 py-1.5 rounded-full flex items-center transition">
+                            設定自動轉存
+                            <svg class="w-3.5 h-3.5 ml-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 目標罐 2：緊急預備金 (35%) -->
+                <div onclick="selectJarAndGoSetup('緊急預備金')" class="bg-white rounded-2xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.03)] border border-gray-100 hover:border-[#00B4B8]/40 transition cursor-pointer">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="w-1.5 h-4 rounded-full bg-[#00B4B8]"></span>
+                            <span class="text-base font-bold text-[#222222]">緊急預備金</span>
+                            <span class="text-[11px] text-[#666666] bg-[#F2F4F7] px-2.5 py-0.5 rounded-full font-medium">安心儲蓄</span>
+                        </div>
+                        <div class="flex items-center text-[#00B4B8] font-bold text-sm">
+                            <span>35%</span>
+                            <svg class="w-4 h-4 ml-0.5 text-[#999999]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                        </div>
+                    </div>
+
+                    <div class="w-full bg-[#EAECEF] rounded-full h-2 mt-3 mb-2.5 overflow-hidden">
+                        <div class="bg-[#00B4B8] h-2 rounded-full" style="width: 35%"></div>
+                    </div>
+
+                    <div class="flex items-baseline justify-between pb-3 border-b border-gray-100">
+                        <div class="text-xs text-[#666666]">
+                            已存 <span class="text-[15px] font-bold text-[#222222] ml-0.5">NT$70,000</span>
+                        </div>
+                        <div class="text-xs text-[#888888]">目標 NT$200,000</div>
+                    </div>
+
+                    <div class="pt-3 flex items-center justify-between">
+                        <div>
+                            <div class="flex items-center space-x-1.5">
+                                <span class="text-[13px] font-bold text-[#222222]">發薪日自動轉存</span>
+                            </div>
+                            <div id="jar-status-緊急預備金" class="text-[11px] text-[#888888] mt-0.5">尚未設定自動轉存</div>
+                        </div>
+                        <button type="button" onclick="event.stopPropagation(); selectJarAndGoSetup('緊急預備金')" class="bg-[#E6F8F8] hover:bg-[#d5f4f4] text-[#00969A] border border-[#B2ECEE] text-xs font-bold px-3.5 py-1.5 rounded-full flex items-center transition">
+                            設定自動轉存
+                            <svg class="w-3.5 h-3.5 ml-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 目標罐 3：換新筆電 (已存 NT$24,000 / 目標 NT$60,000 = 40%) -->
+                <div onclick="selectJarAndGoSetup('換新筆電')" class="bg-white rounded-2xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.03)] border border-gray-100 hover:border-[#00B4B8]/40 transition cursor-pointer">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="w-1.5 h-4 rounded-full bg-[#00B4B8]"></span>
+                            <span class="text-base font-bold text-[#222222]">換新筆電</span>
+                            <span class="text-[11px] text-[#666666] bg-[#F2F4F7] px-2.5 py-0.5 rounded-full font-medium">3C 升級</span>
+                        </div>
+                        <div class="flex items-center text-[#00B4B8] font-bold text-sm">
+                            <span>40%</span>
+                            <svg class="w-4 h-4 ml-0.5 text-[#999999]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                        </div>
+                    </div>
+
+                    <div class="w-full bg-[#EAECEF] rounded-full h-2 mt-3 mb-2.5 overflow-hidden">
+                        <div class="bg-[#00B4B8] h-2 rounded-full" style="width: 40%"></div>
+                    </div>
+
+                    <div class="flex items-baseline justify-between pb-3 border-b border-gray-100">
+                        <div class="text-xs text-[#666666]">
+                            已存 <span class="text-[15px] font-bold text-[#222222] ml-0.5">NT$24,000</span>
+                        </div>
+                        <div class="text-xs text-[#888888]">目標 NT$60,000</div>
+                    </div>
+
+                    <div class="pt-3 flex items-center justify-between">
+                        <div>
+                            <div class="flex items-center space-x-1.5">
+                                <span class="text-[13px] font-bold text-[#222222]">發薪日自動轉存</span>
+                            </div>
+                            <div id="jar-status-換新筆電" class="text-[11px] text-[#888888] mt-0.5">尚未設定自動轉存</div>
+                        </div>
+                        <button type="button" onclick="event.stopPropagation(); selectJarAndGoSetup('換新筆電')" class="bg-[#E6F8F8] hover:bg-[#d5f4f4] text-[#00969A] border border-[#B2ECEE] text-xs font-bold px-3.5 py-1.5 rounded-full flex items-center transition">
+                            設定自動轉存
+                            <svg class="w-3.5 h-3.5 ml-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 底部 Richart 導覽列 -->
+            <nav class="bg-white border-t border-gray-100 px-2 py-2 flex items-center justify-around text-[10px] font-medium text-[#999999] sticky bottom-0 z-20">
+                <div class="flex flex-col items-center space-y-0.5 cursor-pointer" onclick="demoAlert()">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/></svg>
+                    <span>首頁</span>
+                </div>
+                <div class="flex flex-col items-center space-y-0.5 text-[#00B4B8] font-bold cursor-pointer" onclick="demoAlert()">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zM11 13a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+                    <span>總覽</span>
+                </div>
+                <div class="flex flex-col items-center space-y-0.5 cursor-pointer" onclick="demoAlert()">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-11a1 1 0 10-2 0v2H7a1 1 0 100 2h2v2a1 1 0 102 0v-2h2a1 1 0 100-2h-2V7z" clip-rule="evenodd"/></svg>
+                    <span>收付</span>
+                </div>
+                <div class="flex flex-col items-center space-y-0.5 cursor-pointer" onclick="demoAlert()">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                    <span>探索</span>
+                </div>
+                <div class="flex flex-col items-center space-y-0.5 relative cursor-pointer" onclick="demoAlert()">
+                    <span class="absolute -top-1.5 -right-2 bg-[#E87A24] text-white text-[8px] font-bold px-1 rounded-full leading-tight">New</span>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/></svg>
+                    <span>我的</span>
+                </div>
+            </nav>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- 畫面二：發薪日自動轉存設定頁 (view-setup)  -->
+        <!-- ========================================== -->
+        <div id="view-setup" class="hidden flex-1 flex flex-col bg-[#F5F7F8]">
+            <!-- 頂部導覽列 -->
+            <header class="bg-white px-4 pt-4 pb-3 flex items-center justify-between border-b border-gray-100 sticky top-0 z-20">
+                <button type="button" onclick="switchView('overview')" class="w-9 h-9 flex items-center justify-center rounded-full hover:bg-gray-100 text-[#222222]">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                </button>
+                <h1 class="text-[17px] font-bold text-[#222222] tracking-wide">設定自動轉存</h1>
+                <div class="w-9"></div>
+            </header>
+
+            <!-- 表單主內容區 -->
+            <div class="flex-1 p-4 space-y-4 overflow-y-auto no-scrollbar pb-28">
+
+                <!-- 主卡片：僅保留四項核心設定 -->
+                <div class="bg-white rounded-2xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.03)] border border-gray-100 space-y-4">
+
+                    <!-- 1. 目標罐 -->
+                    <div>
+                        <label for="target-jar" class="block text-xs font-bold text-[#555555] mb-1.5">目標罐</label>
+                        <div class="relative">
+                            <select id="target-jar" onchange="updateEstimate()" class="w-full appearance-none bg-[#F7F9FA] border border-[#E2E6EA] text-[#222222] text-sm font-bold rounded-xl px-3.5 py-3 pr-9 focus:outline-none focus:border-[#00B4B8] focus:bg-white transition">
+                                <option value="日本旅行">日本旅行（已存 NT$62,000 / 目標 NT$100,000）</option>
+                                <option value="緊急預備金">緊急預備金（已存 NT$70,000 / 目標 NT$200,000）</option>
+                                <option value="換新筆電">換新筆電（已存 NT$24,000 / 目標 NT$60,000）</option>
+                            </select>
+                            <div class="pointer-events-none absolute inset-y-0 right-3 flex items-center text-[#00B4B8]">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. 轉出帳號（維持第一版下拉選單與選項） -->
+                    <div>
+                        <label for="source-account" class="block text-xs font-bold text-[#555555] mb-1.5">轉出帳號</label>
+                        <div class="relative">
+                            <select id="source-account" class="w-full appearance-none bg-[#F7F9FA] border border-[#E2E6EA] text-[#222222] text-sm font-bold rounded-xl px-3.5 py-3 pr-9 focus:outline-none focus:border-[#00B4B8] focus:bg-white transition">
+                                <option value="Richart 活儲帳戶（末四碼 8821）">Richart 活儲帳戶（末四碼 8821）｜餘額 NT$86,500</option>
+                                <option value="Richart 薪轉優利帳戶（末四碼 3094）">Richart 薪轉優利帳戶（末四碼 3094）｜餘額 NT$24,200</option>
+                            </select>
+                            <div class="pointer-events-none absolute inset-y-0 right-3 flex items-center text-[#00B4B8]">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. 發薪日 -->
+                    <div>
+                        <label for="payday" class="block text-xs font-bold text-[#555555] mb-1.5">發薪日</label>
+                        <div class="relative">
+                            <select id="payday" class="w-full appearance-none bg-[#F7F9FA] border border-[#E2E6EA] text-[#222222] text-sm font-bold rounded-xl px-3.5 py-3 pr-9 focus:outline-none focus:border-[#00B4B8] focus:bg-white transition">
+                                <!-- 由 JS 動態產生每月 1 日至 31 日 -->
+                            </select>
+                            <div class="pointer-events-none absolute inset-y-0 right-3 flex items-center text-[#00B4B8]">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. 轉存金額（整併切換鈕 + 單一輸入框 + 快捷按鈕） -->
+                    <div class="pt-1 border-t border-gray-100">
+                        <div class="flex items-center justify-between mb-2">
+                            <label for="transfer-amount" class="text-xs font-bold text-[#555555]">轉存金額</label>
+                            <!-- Richart 膠囊切換鈕：固定金額 / 薪水比例 -->
+                            <div class="inline-flex bg-[#F0F3F5] p-0.5 rounded-full">
+                                <button type="button" id="btn-mode-fixed" onclick="switchAmountMode('fixed')" class="px-3 py-1 text-xs font-bold rounded-full bg-[#00B4B8] text-white shadow-sm transition">
+                                    固定金額
+                                </button>
+                                <button type="button" id="btn-mode-ratio" onclick="switchAmountMode('ratio')" class="px-3 py-1 text-xs font-bold rounded-full text-[#666666] hover:text-[#222222] transition">
+                                    薪水比例
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 單一金額 / 比例輸入框 -->
+                        <div class="relative flex items-center">
+                            <span id="amount-prefix" class="absolute left-3.5 text-base font-bold text-[#222222]">NT$</span>
+                            <input type="number" id="transfer-amount" inputmode="numeric" value="5000" min="100" step="100" oninput="updateEstimate()" placeholder="請輸入金額" class="w-full bg-[#F7F9FA] border border-[#E2E6EA] text-[#222222] text-lg font-black rounded-xl pl-12 pr-10 py-3 focus:outline-none focus:border-[#00B4B8] focus:bg-white transition">
+                            <span id="amount-suffix" class="hidden absolute right-3.5 text-base font-bold text-[#222222]">%</span>
+                        </div>
+
+                        <!-- 快捷金額按鈕（固定金額模式：直接顯示金額，無加號） -->
+                        <div id="quick-amounts-fixed" class="grid grid-cols-4 gap-2 mt-2.5">
+                            <button type="button" onclick="setQuickValue(1000)" class="py-1.5 px-2 bg-[#E6F8F8] hover:bg-[#d5f4f4] text-[#00969A] font-bold text-xs rounded-full border border-[#B2ECEE] transition">$1,000</button>
+                            <button type="button" onclick="setQuickValue(3000)" class="py-1.5 px-2 bg-[#E6F8F8] hover:bg-[#d5f4f4] text-[#00969A] font-bold text-xs rounded-full border border-[#B2ECEE] transition">$3,000</button>
+                            <button type="button" onclick="setQuickValue(5000)" class="py-1.5 px-2 bg-[#E6F8F8] hover:bg-[#d5f4f4] text-[#00969A] font-bold text-xs rounded-full border border-[#B2ECEE] transition">$5,000</button>
+                            <button type="button" onclick="setQuickValue(10000)" class="py-1.5 px-2 bg-[#E6F8F8] hover:bg-[#d5f4f4] text-[#00969A] font-bold text-xs rounded-full border border-[#B2ECEE] transition">$10,000</button>
+                        </div>
+
+                        <!-- 快捷比例按鈕（薪水比例模式：10%、15%、20%、30%） -->
+                        <div id="quick-amounts-ratio" class="hidden grid grid-cols-4 gap-2 mt-2.5">
+                            <button type="button" onclick="setQuickValue(10)" class="py-1.5 px-2 bg-[#E6F8F8] hover:bg-[#d5f4f4] text-[#00969A] font-bold text-xs rounded-full border border-[#B2ECEE] transition">10%</button>
+                            <button type="button" onclick="setQuickValue(15)" class="py-1.5 px-2 bg-[#E6F8F8] hover:bg-[#d5f4f4] text-[#00969A] font-bold text-xs rounded-full border border-[#B2ECEE] transition">15%</button>
+                            <button type="button" onclick="setQuickValue(20)" class="py-1.5 px-2 bg-[#E6F8F8] hover:bg-[#d5f4f4] text-[#00969A] font-bold text-xs rounded-full border border-[#B2ECEE] transition">20%</button>
+                            <button type="button" onclick="setQuickValue(30)" class="py-1.5 px-2 bg-[#E6F8F8] hover:bg-[#d5f4f4] text-[#00969A] font-bold text-xs rounded-full border border-[#B2ECEE] transition">30%</button>
+                        </div>
+
+                        <!-- 達標預覽區塊（純主色三行精簡版） -->
+                        <div class="mt-3.5 bg-[#E6F8F8] rounded-2xl p-3.5 border border-[#B2ECEE] space-y-2">
+                            <!-- 第一行（最大、粗體） -->
+                            <div id="preview-headline" class="text-base font-bold text-[#222222]">
+                                再存 8 次，日本旅行達標
+                            </div>
+
+                            <!-- 第二行：單一主色進度條 + 右側目前百分比 -->
+                            <div class="flex items-center space-x-2.5">
+                                <div class="flex-1 bg-white rounded-full h-2 overflow-hidden">
+                                    <div id="preview-progress-bar" class="bg-[#00B4B8] h-2 rounded-full transition-all duration-300" style="width: 62%"></div>
+                                </div>
+                                <span id="preview-progress-text" class="text-xs font-bold text-[#00969A] shrink-0">62%</span>
+                            </div>
+
+                            <!-- 第三行：主色小字 -->
+                            <div id="boost-hint" class="text-xs font-medium text-[#00969A]">
+                                每次多存 $1,000，少存 2 次
+                            </div>
+                        </div>
+
+                        <p id="ratio-hint" class="hidden text-[11px] text-[#888888] mt-1.5">
+                            ＊依平均薪資 NT$50,000 試算
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 可展開的「進階設定」區塊 -->
+                <div class="bg-white rounded-2xl shadow-[0_2px_8px_rgba(0,0,0,0.03)] border border-gray-100 overflow-hidden">
+                    <button type="button" onclick="toggleAdvancedSettings()" class="w-full px-4 py-3.5 flex items-center justify-between text-left hover:bg-gray-50/70 transition">
+                        <div class="flex items-center space-x-2">
+                            <span class="w-1.5 h-4 rounded-full bg-[#00B4B8]"></span>
+                            <span class="text-sm font-bold text-[#222222]">進階設定</span>
+                            <span class="text-[11px] text-[#888888] font-normal">（執行期間與上限）</span>
+                        </div>
+                        <svg id="advanced-arrow" class="w-4 h-4 text-[#00B4B8] transform transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+
+                    <!-- 進階設定展開內容 -->
+                    <div id="advanced-content" class="hidden px-4 pb-4 pt-3 border-t border-gray-100 space-y-4">
+                        <!-- 起始月份與結束月份（上下堆疊避免 iPhone 上重疊） -->
+                        <div class="space-y-3">
+                            <div>
+                                <label for="start-month" class="block text-xs font-bold text-[#555555] mb-1.5">起始月份</label>
+                                <input type="month" id="start-month" class="w-full block bg-[#F7F9FA] border border-[#E2E6EA] text-[#222222] text-sm font-medium rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-[#00B4B8] focus:bg-white">
+                            </div>
+                            <div>
+                                <label for="end-month" class="block text-xs font-bold text-[#555555] mb-1.5">結束月份 <span class="text-[#999999] font-normal">（選填，留空則持續執行）</span></label>
+                                <input type="month" id="end-month" class="w-full block bg-[#F7F9FA] border border-[#E2E6EA] text-[#222222] text-sm font-medium rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-[#00B4B8] focus:bg-white">
+                            </div>
+                        </div>
+
+                        <!-- 每月轉存上限 -->
+                        <div>
+                            <label for="monthly-limit" class="block text-xs font-bold text-[#555555] mb-1.5">每月轉存上限 <span class="text-[#999999] font-normal">（選填）</span></label>
+                            <div class="relative flex items-center">
+                                <span class="absolute left-3.5 text-sm font-bold text-[#666666]">NT$</span>
+                                <input type="number" id="monthly-limit" inputmode="numeric" placeholder="未設定上限" class="w-full bg-[#F7F9FA] border border-[#E2E6EA] text-[#222222] text-sm font-medium rounded-xl pl-12 pr-3.5 py-2.5 focus:outline-none focus:border-[#00B4B8] focus:bg-white">
+                            </div>
+                        </div>
+
+                        <!-- 帳戶最低保留餘額 -->
+                        <div>
+                            <label for="min-balance" class="block text-xs font-bold text-[#555555] mb-1.5">帳戶最低保留餘額 <span class="text-[#999999] font-normal">（選填）</span></label>
+                            <div class="relative flex items-center">
+                                <span class="absolute left-3.5 text-sm font-bold text-[#666666]">NT$</span>
+                                <input type="number" id="min-balance" inputmode="numeric" value="10000" placeholder="例如：10000" class="w-full bg-[#F7F9FA] border border-[#E2E6EA] text-[#222222] text-sm font-medium rounded-xl pl-12 pr-3.5 py-2.5 focus:outline-none focus:border-[#00B4B8] focus:bg-white">
+                            </div>
+                            <p class="text-[11px] text-[#888888] mt-1">轉出後若低於此保留餘額，當日將暫停自動轉存</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 自動轉存規則說明 -->
+                <div class="bg-[#EEF3F5] rounded-2xl p-4 space-y-2">
+                    <div class="flex items-center space-x-1.5 text-xs font-bold text-[#444444]">
+                        <svg class="w-4 h-4 text-[#00B4B8] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span>自動轉存規則說明</span>
+                    </div>
+                    <ul class="text-xs text-[#666666] space-y-1.5 pl-5 list-disc leading-relaxed">
+                        <li>轉存結果一律以 App 推播通知。</li>
+                        <li>目標罐達成設定金額後，系統將自動停止轉存。</li>
+                        <li>發薪日若遇例假日或國定假日，將順延至次一營業日執行。</li>
+                        <li>扣款當日若轉出帳戶可用餘額不足，當日將不執行轉存（不另行補扣）。</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- 底部固定確認按鈕 -->
+            <div class="bg-white border-t border-gray-100 p-4 sticky bottom-0 z-20">
+                <button type="button" onclick="submitSetup()" class="w-full bg-[#00B4B8] hover:bg-[#009FA3] active:scale-[0.99] text-white font-bold text-[15px] py-3.5 rounded-full shadow-md shadow-[#00B4B8]/25 transition">
+                    確認設定
+                </button>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- 畫面三：設定完成頁 (view-complete)         -->
+        <!-- ========================================== -->
+        <div id="view-complete" class="hidden flex-1 flex flex-col bg-[#F5F7F8]">
+            <!-- 頂部導覽列 -->
+            <header class="bg-white px-4 pt-4 pb-3 flex items-center justify-center border-b border-gray-100 sticky top-0 z-20">
+                <h1 class="text-[17px] font-bold text-[#222222] tracking-wide">設定完成</h1>
+            </header>
+
+            <div class="flex-1 p-4 space-y-4 overflow-y-auto no-scrollbar pb-4">
+                <!-- 成功提示視覺 -->
+                <div class="bg-white rounded-2xl p-6 text-center shadow-[0_2px_8px_rgba(0,0,0,0.03)] border border-gray-100">
+                    <div class="w-14 h-14 bg-[#E6F8F8] text-[#00B4B8] rounded-full flex items-center justify-center mx-auto mb-3">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                    </div>
+                    <h2 class="text-lg font-bold text-[#222222]">發薪日自動轉存已啟用</h2>
+                    <p class="text-xs text-[#777777] mt-1">系統將於指定發薪日自動為您累積目標存款</p>
+
+                    <!-- 下次預告：縮成一行小字 -->
+                    <div id="next-preview-sentence" style="margin-top:10px;font-size:12px;font-weight:700;color:#00969A">
+                        12/5 存入第一筆 $5,000，再存 8 次達標
+                    </div>
+                    <div class="hidden"><div id="next-progress-bar" style="width:62%"></div></div>
+                </div>
+
+                <!-- 設定明細列表 -->
+                <div class="bg-white rounded-2xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.03)] border border-gray-100">
+                    <div class="flex items-center space-x-2 pb-2.5 mb-2 border-b border-gray-100">
+                        <span class="w-1.5 h-4 rounded-full bg-[#00B4B8]"></span>
+                        <h3 class="text-xs font-bold text-[#666666]">本次設定內容</h3>
+                    </div>
+
+                    <div class="divide-y divide-gray-100 text-sm">
+                        <div class="py-3 flex justify-between items-center gap-4">
+                            <span class="text-[#777777] text-xs shrink-0">目標罐</span>
+                            <span id="summary-jar" class="font-bold text-[#222222] text-right">日本旅行</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center gap-4">
+                            <span class="text-[#777777] text-xs shrink-0">轉出帳號</span>
+                            <span id="summary-account" class="font-bold text-[#222222] text-right text-xs sm:text-sm">Richart 活儲帳戶（末四碼 8821）</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center gap-4">
+                            <span class="text-[#777777] text-xs shrink-0">發薪日</span>
+                            <span id="summary-payday" class="font-bold text-[#222222] text-right">每月 5 日</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center gap-4">
+                            <span class="text-[#777777] text-xs shrink-0">轉存金額</span>
+                            <span id="summary-amount" class="font-bold text-[#222222] text-right">固定金額 NT$ 5,000</span>
+                        </div>
+                        <button type="button" id="summary-adv-toggle" onclick="toggleSummaryAdvanced()" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;background:none;border-left:0;border-right:0;border-bottom:0;text-align:left">
+                            <span style="font-size:12px;color:#777777">進階設定<span style="color:#AAAAAA">（執行期間與上限）</span></span>
+                            <svg id="summary-adv-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00B4B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;transition:transform .2s"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div id="summary-adv" class="hidden divide-y divide-gray-100">
+                        <div class="py-3 flex justify-between items-center gap-4">
+                            <span class="text-[#777777] text-xs shrink-0">執行期間</span>
+                            <span id="summary-period" class="font-medium text-[#222222] text-right text-xs">2026-12 起（持續執行）</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center gap-4">
+                            <span class="text-[#777777] text-xs shrink-0">每月轉存上限</span>
+                            <span id="summary-limit" class="font-medium text-[#222222] text-right text-xs">無上限</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center gap-4">
+                            <span class="text-[#777777] text-xs shrink-0">帳戶最低保留餘額</span>
+                            <span id="summary-min-balance" class="font-medium text-[#222222] text-right text-xs">NT$ 10,000</span>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            <!-- 其他目標罐：引導一併開啟自動轉存（12/03 人工新增） -->
+                <div id="other-jars-card" class="bg-white rounded-2xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.03)] border border-gray-100">
+                    <div style="display:flex;align-items:center;gap:8px;padding-bottom:4px">
+                        <span style="width:6px;height:16px;border-radius:999px;background:#00B4B8;flex:none"></span>
+                        <h3 style="font-size:16px;font-weight:700;color:#222222">其他目標罐也一起自動存？</h3>
+                    </div>
+                    <p style="font-size:13.5px;color:#777777;margin:3px 0 4px 14px">還有 <b id="other-jars-count" style="color:#E87A24">2 個</b>目標罐尚未設定自動轉存</p>
+                    <div id="other-jars-list"></div>
+                </div>
+            </div>
+
+            <!-- 底部操作按鈕 -->
+            <div class="bg-white border-t border-gray-100 p-4 sticky bottom-0 z-20">
+                <button type="button" onclick="finishAndBackToOverview()" class="w-full bg-[#00B4B8] hover:bg-[#009FA3] active:scale-[0.99] text-white font-bold text-[15px] py-3.5 rounded-full shadow-md shadow-[#00B4B8]/25 transition">
+                    返回我的小查罐
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // ===== 12/03 人工新增：完成頁「其他目標罐」與明細收合 =====
+        const configuredJars = {};
+        function applyJarStatus(jarName, times) {
+            const statusEl = document.getElementById(`jar-status-${jarName}`);
+            if (statusEl) {
+                statusEl.textContent = `自動存錢中・再存 ${times} 次達標`;
+                statusEl.className = 'text-[11px] font-bold text-[#00969A] mt-0.5';
+            }
+        }
+        function renderOtherJars() {
+            const card = document.getElementById('other-jars-card');
+            const list = document.getElementById('other-jars-list');
+            const rest = Object.keys(jarData).filter(n => !(n in configuredJars));
+            if (rest.length === 0) { card.style.display = 'none'; return; }
+            card.style.display = '';
+            document.getElementById('other-jars-count').textContent = `${rest.length} 個`;
+            list.innerHTML = rest.map((n, i) => {
+                const j = jarData[n];
+                const pct = Math.min(100, Math.round((j.saved / j.target) * 100));
+                return `<div style="display:flex;align-items:center;gap:12px;padding:12px 0;${i > 0 ? 'border-top:1px solid #F0F2F4;' : ''}">
+                    <div style="flex:1;min-width:0">
+                        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px"><span style="font-size:16px;font-weight:700;color:#222222">${n}</span><span style="font-size:14px;font-weight:700;color:#00969A">${pct}%</span></div>
+                        <div style="margin-top:7px;height:7px;border-radius:999px;background:#EEF1F3;overflow:hidden"><div style="height:7px;border-radius:999px;background:#00B4B8;width:${pct}%"></div></div>
+                        <div style="margin-top:6px;font-size:12.5px;color:#888888">已存 NT$${formatNumber(j.saved)}／目標 NT$${formatNumber(j.target)}</div>
+                    </div>
+                    <button type="button" onclick="selectJarAndGoSetup('${n}')" style="flex:none;background:none;border:0;color:#00969A;font-size:15px;font-weight:500;padding:6px 0 6px 6px;white-space:nowrap">設定 ›</button>
+                </div>`;
+            }).join('');
+        }
+        function toggleSummaryAdvanced(forceClose) {
+            const box = document.getElementById('summary-adv');
+            if (forceClose === true) box.classList.add('hidden'); else box.classList.toggle('hidden');
+            const open = !box.classList.contains('hidden');
+            document.getElementById('summary-adv-chevron').style.transform = open ? 'rotate(180deg)' : 'rotate(0deg)';
+        }
+
+        // 目標罐資料庫（換新筆電：已存 NT$24,000 / 目標 NT$60,000）
+        const jarData = {
+            '日本旅行': { saved: 62000, target: 100000 },
+            '緊急預備金': { saved: 70000, target: 200000 },
+            '換新筆電': { saved: 24000, target: 60000 }
+        };
+
+        const ASSUMED_SALARY = 50000;
+
+        // 目前轉存方式：'fixed' (固定金額) 或 'ratio' (薪水比例)
+        let currentMode = 'fixed';
+        let isAdvancedOpen = false;
+        let lastSavedConfig = null;
+
+        // 初始化頁面預設值
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. 產生發薪日選項 (1~31日)
+            const paydaySelect = document.getElementById('payday');
+            for (let d = 1; d <= 31; d++) {
+                const opt = document.createElement('option');
+                opt.value = d;
+                opt.textContent = `每月 ${d} 日`;
+                if (d === 5) opt.selected = true;
+                paydaySelect.appendChild(opt);
+            }
+
+            // 2. 設定起始月份預設為當月 (YYYY-MM)
+            const now = new Date();
+            const yyyy = now.getFullYear();
+            const mm = String(now.getMonth() + 1).padStart(2, '0');
+            document.getElementById('start-month').value = `${yyyy}-${mm}`;
+
+            // 3. 初始化預估計算
+            updateEstimate();
+        });
+
+        // 切換三個主要畫面：'overview' | 'setup' | 'complete'
+        function switchView(viewName) {
+            document.getElementById('view-overview').classList.add('hidden');
+            document.getElementById('view-setup').classList.add('hidden');
+            document.getElementById('view-complete').classList.add('hidden');
+
+            document.getElementById(`view-${viewName}`).classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // 從總覽頁點擊特定目標罐卡片或按鈕進入設定頁
+        function selectJarAndGoSetup(jarName) {
+            const jarSelect = document.getElementById('target-jar');
+            jarSelect.value = jarName;
+            updateEstimate();
+            switchView('setup');
+        }
+
+        // 切換「固定金額」與「薪水比例」
+        function switchAmountMode(mode) {
+            currentMode = mode;
+            const btnFixed = document.getElementById('btn-mode-fixed');
+            const btnRatio = document.getElementById('btn-mode-ratio');
+            const prefix = document.getElementById('amount-prefix');
+            const suffix = document.getElementById('amount-suffix');
+            const input = document.getElementById('transfer-amount');
+            const quickFixed = document.getElementById('quick-amounts-fixed');
+            const quickRatio = document.getElementById('quick-amounts-ratio');
+            const ratioHint = document.getElementById('ratio-hint');
+
+            if (mode === 'fixed') {
+                btnFixed.className = 'px-3 py-1 text-xs font-bold rounded-full bg-[#00B4B8] text-white shadow-sm transition';
+                btnRatio.className = 'px-3 py-1 text-xs font-bold rounded-full text-[#666666] hover:text-[#222222] transition';
+
+                prefix.classList.remove('hidden');
+                suffix.classList.add('hidden');
+                input.classList.remove('pl-4', 'pr-10');
+                input.classList.add('pl-12', 'pr-4');
+                input.min = '100';
+                input.max = '';
+                input.step = '100';
+                input.value = '5000';
+                input.placeholder = '請輸入金額';
+
+                quickFixed.classList.remove('hidden');
+                quickRatio.classList.add('hidden');
+                ratioHint.classList.add('hidden');
+            } else {
+                btnRatio.className = 'px-3 py-1 text-xs font-bold rounded-full bg-[#00B4B8] text-white shadow-sm transition';
+                btnFixed.className = 'px-3 py-1 text-xs font-bold rounded-full text-[#666666] hover:text-[#222222] transition';
+
+                prefix.classList.add('hidden');
+                suffix.classList.remove('hidden');
+                input.classList.remove('pl-12', 'pr-4');
+                input.classList.add('pl-4', 'pr-10');
+                input.min = '1';
+                input.max = '50';
+                input.step = '1';
+                input.value = '10';
+                input.placeholder = '請輸入比例 (1~50)';
+
+                quickFixed.classList.add('hidden');
+                quickRatio.classList.remove('hidden');
+                ratioHint.classList.remove('hidden');
+            }
+            updateEstimate();
+        }
+
+        // 點擊快捷金額或快捷比例按鈕（直接代入數值並重新試算）
+        function setQuickValue(val) {
+            const input = document.getElementById('transfer-amount');
+            input.value = val;
+            updateEstimate();
+        }
+
+        // 計算下一次發薪扣款日與預計達標年月（依畫面設定動態計算）
+        function calculateScheduleInfo(paydayNum, monthsNeeded) {
+            const now = new Date();
+            const startMonthVal = document.getElementById('start-month').value;
+            let baseYear = now.getFullYear();
+            let baseMonth = now.getMonth(); // 0-indexed
+
+            if (startMonthVal) {
+                const parts = startMonthVal.split('-');
+                const sy = parseInt(parts[0], 10);
+                const sm = parseInt(parts[1], 10) - 1;
+                if (sy > baseYear || (sy === baseYear && sm > baseMonth)) {
+                    baseYear = sy;
+                    baseMonth = sm;
+                }
+            }
+
+            // 計算下一次扣款月份
+            let nextYear = baseYear;
+            let nextMonth = baseMonth;
+            if (nextYear === now.getFullYear() && nextMonth === now.getMonth()) {
+                const maxDaysThisMonth = new Date(nextYear, nextMonth + 1, 0).getDate();
+                const effectiveDayThisMonth = Math.min(paydayNum, maxDaysThisMonth);
+                if (effectiveDayThisMonth <= now.getDate()) {
+                    nextMonth += 1;
+                    if (nextMonth > 11) {
+                        nextMonth = 0;
+                        nextYear += 1;
+                    }
+                }
+            }
+
+            const maxDaysTarget = new Date(nextYear, nextMonth + 1, 0).getDate();
+            const actualPayday = Math.min(paydayNum, maxDaysTarget);
+            const nextDateStr = `${nextYear}/${nextMonth + 1}/${actualPayday}`;
+            const nextShortDateStr = `${nextMonth + 1}/${actualPayday}`;
+
+            // 計算達標年月（第 1 次扣款在 nextMonth，第 monthsNeeded 次扣款在 nextMonth + monthsNeeded - 1）
+            const offset = Math.max(0, monthsNeeded - 1);
+            const totalMonths = nextYear * 12 + nextMonth + offset;
+            const targetYear = Math.floor(totalMonths / 12);
+            const targetMonth = (totalMonths % 12) + 1;
+            const targetYmStr = `${targetYear}/${targetMonth} 達標`;
+
+            return { nextDateStr, nextShortDateStr, targetYmStr };
+        }
+
+        // 即時計算達標次數與多存一點可少存幾次
+        function updateEstimate() {
+            const jarName = document.getElementById('target-jar').value;
+            const jar = jarData[jarName] || { saved: 0, target: 100000 };
+            const remaining = Math.max(0, jar.target - jar.saved);
+            const currentPct = Math.min(100, Math.round((jar.saved / jar.target) * 100));
+
+            const rawVal = parseFloat(document.getElementById('transfer-amount').value);
+
+            const previewHeadline = document.getElementById('preview-headline');
+            const previewProgressText = document.getElementById('preview-progress-text');
+            const previewProgressBar = document.getElementById('preview-progress-bar');
+            const boostHintEl = document.getElementById('boost-hint');
+
+            previewProgressBar.style.width = `${currentPct}%`;
+            previewProgressText.textContent = `${currentPct}%`;
+
+            if (isNaN(rawVal) || rawVal <= 0) {
+                previewHeadline.textContent = `請輸入轉存金額`;
+                boostHintEl.classList.add('hidden');
+                return;
+            }
+
+            const perTransfer = currentMode === 'fixed'
+                ? Math.round(rawVal)
+                : Math.round(ASSUMED_SALARY * (rawVal / 100));
+
+            if (remaining === 0) {
+                previewHeadline.textContent = `${jarName}已達標`;
+                boostHintEl.classList.add('hidden');
+                return;
+            }
+
+            const times = Math.ceil(remaining / perTransfer);
+            previewHeadline.textContent = `再存 ${times} 次，${jarName}達標`;
+
+            // 第三行提示：沒有減少就不顯示
+            let hintText = '';
+            if (currentMode === 'fixed') {
+                const boostedTransfer = perTransfer + 1000;
+                const boostedTimes = Math.ceil(remaining / boostedTransfer);
+                const savedTimes = times - boostedTimes;
+                if (savedTimes >= 1) hintText = `每次多存 $1,000，少存 ${savedTimes} 次`;
+            } else {
+                const nextRatio = Math.min(50, rawVal + 5);
+                if (nextRatio > rawVal) {
+                    const boostedTransfer = Math.round(ASSUMED_SALARY * (nextRatio / 100));
+                    const boostedTimes = Math.ceil(remaining / boostedTransfer);
+                    const savedTimes = times - boostedTimes;
+                    if (savedTimes >= 1) hintText = `比例調至 ${nextRatio}%，少存 ${savedTimes} 次`;
+                }
+            }
+
+            if (hintText) {
+                boostHintEl.textContent = hintText;
+                boostHintEl.classList.remove('hidden');
+            } else {
+                boostHintEl.classList.add('hidden');
+            }
+        }
+
+        // 展開 / 收合「進階設定」
+        function toggleAdvancedSettings() {
+            isAdvancedOpen = !isAdvancedOpen;
+            const content = document.getElementById('advanced-content');
+            const arrow = document.getElementById('advanced-arrow');
+
+            if (isAdvancedOpen) {
+                content.classList.remove('hidden');
+                arrow.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                arrow.classList.remove('rotate-180');
+            }
+        }
+
+        // 顯示自訂提示條
+        let toastTimer = null;
+        function showToast(msg) {
+            const toast = document.getElementById('toast-message');
+            const text = document.getElementById('toast-text');
+            text.textContent = msg;
+            toast.classList.remove('hidden');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 2600);
+        }
+
+        // 千分位格式化
+        function formatNumber(num) {
+            return Number(num).toLocaleString('zh-TW');
+        }
+
+        // 驗證並送出設定，跳轉至「設定完成頁」
+        function submitSetup() {
+            const targetJar = document.getElementById('target-jar').value;
+            const sourceAccount = document.getElementById('source-account').value;
+            const payday = document.getElementById('payday').value;
+            const rawAmount = document.getElementById('transfer-amount').value;
+            const amountVal = parseFloat(rawAmount);
+
+            const startMonth = document.getElementById('start-month').value;
+            const endMonth = document.getElementById('end-month').value;
+            const monthlyLimit = document.getElementById('monthly-limit').value;
+            const minBalance = document.getElementById('min-balance').value;
+
+            // 基本檢核
+            if (!rawAmount || isNaN(amountVal) || amountVal <= 0) {
+                showToast('請輸入有效的轉存金額或比例');
+                document.getElementById('transfer-amount').focus();
+                return;
+            }
+            if (currentMode === 'fixed' && amountVal < 100) {
+                showToast('單筆固定轉存金額最低為 NT$ 100');
+                document.getElementById('transfer-amount').focus();
+                return;
+            }
+            if (currentMode === 'ratio' && (amountVal < 1 || amountVal > 50)) {
+                showToast('薪水比例請設定於 1% 至 50% 之間');
+                document.getElementById('transfer-amount').focus();
+                return;
+            }
+            if (startMonth && endMonth && endMonth < startMonth) {
+                showToast('結束月份不可早於起始月份');
+                if (!isAdvancedOpen) toggleAdvancedSettings();
+                return;
+            }
+
+            // 組合轉存金額文字
+            const amountText = currentMode === 'fixed'
+                ? `固定金額 NT$ ${formatNumber(amountVal)}`
+                : `薪水比例 ${amountVal}%（約 NT$ ${formatNumber(Math.round(ASSUMED_SALARY * (amountVal / 100)))}）`;
+
+            // 計算達標次數與下一次扣款日，供完成頁與總覽頁使用
+            const jar = jarData[targetJar] || { saved: 0, target: 100000 };
+            const remaining = Math.max(0, jar.target - jar.saved);
+            const perTransfer = currentMode === 'fixed'
+                ? Math.round(amountVal)
+                : Math.round(ASSUMED_SALARY * (amountVal / 100));
+            const times = remaining === 0 ? 0 : (perTransfer > 0 ? Math.max(1, Math.ceil(remaining / perTransfer)) : 1);
+            const schedule = calculateScheduleInfo(parseInt(payday, 10) || 5, Math.max(1, times));
+
+            const currentPct = Math.min(100, Math.round((jar.saved / jar.target) * 100));
+
+            // 記錄本次設定，供返回總覽時更新卡片狀態
+            lastSavedConfig = {
+                jar: targetJar,
+                times: times
+            };
+            // 12/03：立即更新總覽狀態，並重畫完成頁的「其他目標罐」
+            configuredJars[targetJar] = times;
+            applyJarStatus(targetJar, times);
+            renderOtherJars();
+            toggleSummaryAdvanced(true);
+
+            // 填入設定完成頁摘要
+            document.getElementById('summary-jar').textContent = targetJar;
+            document.getElementById('summary-account').textContent = sourceAccount;
+            document.getElementById('summary-payday').textContent = `每月 ${payday} 日`;
+            document.getElementById('summary-amount').textContent = amountText;
+
+            // 填入「下次預告」一句話與單色進度條
+            document.getElementById('next-preview-sentence').textContent =
+                `${schedule.nextShortDateStr} 存入第一筆 $${formatNumber(perTransfer)}，再存 ${times} 次達標`;
+            document.getElementById('next-progress-bar').style.width = `${currentPct}%`;
+
+            const startText = startMonth ? startMonth : '立即生效';
+            const endText = endMonth ? ` 至 ${endMonth}` : ' 起（持續執行）';
+            document.getElementById('summary-period').textContent = `${startText}${endText}`;
+
+            document.getElementById('summary-limit').textContent = (monthlyLimit && Number(monthlyLimit) > 0)
+                ? `NT$ ${formatNumber(monthlyLimit)}`
+                : '無上限';
+
+            document.getElementById('summary-min-balance').textContent = (minBalance && Number(minBalance) > 0)
+                ? `NT$ ${formatNumber(minBalance)}`
+                : '未設定';
+
+
+            // 切換至完成頁
+            switchView('complete');
+        }
+
+        // 從完成頁返回總覽頁並更新該目標罐的轉存狀態文字
+        function finishAndBackToOverview() {
+            if (lastSavedConfig) {
+                const statusEl = document.getElementById(`jar-status-${lastSavedConfig.jar}`);
+                if (statusEl) {
+                    statusEl.textContent = `自動存錢中・再存 ${lastSavedConfig.times} 次達標`;
+                    statusEl.className = 'text-[11px] font-bold text-[#00969A] mt-0.5';
+                }
+            }
+            switchView('overview');
+        }
+    </script>
+<div id="demo-alert" onclick="this.style.display='none'" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.45);align-items:center;justify-content:center;padding:24px"><div onclick="event.stopPropagation()" style="background:#fff;border-radius:16px;width:100%;max-width:280px;overflow:hidden;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.25)"><div style="padding:24px 20px 20px;font-size:15px;font-weight:700;color:#222;line-height:1.5">僅 Demo 小查罐自動轉存</div><button type="button" onclick="document.getElementById('demo-alert').style.display='none'" style="display:block;width:100%;padding:13px 0;border:0;border-top:1px solid #eee;background:#fff;color:#00969A;font-size:15px;font-weight:700">確定</button></div></div>
+<script>function demoAlert(){document.getElementById('demo-alert').style.display='flex'}</script>
+</body>
+</html>
